@@ -1,0 +1,11 @@
+/* brings older pages in line with the new homepage palette, and adds their missing mobile menu */
+:root{--bg:#0E0D0B;--bg2:#0E0D0B;--panel:#181613;--line:#332F28;--text:#F2EEE6;--mute:#ABA597}
+.cg,.cur{display:none!important}
+.navmenu{display:none}
+@media(max-width:900px){
+.navmenu{display:block;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--text);font:600 14px Inter,sans-serif;cursor:pointer}
+nav ul.open{display:flex!important;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:70px;margin:0;background:#0E0D0B;border-bottom:1px solid var(--line);padding:6px 22px 14px}
+nav ul.open a{display:block;padding:13px 0;font-size:18px;color:var(--text)}
+}
+@media(max-width:420px){nav .nr .btn.mag{display:none}}
+nav{background:rgba(14,13,11,.88)!important}
