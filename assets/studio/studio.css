@@ -150,7 +150,7 @@ details p{color:var(--mute);padding:0 0 26px;max-width:40em}
 /* case pages */
 .case .c-hero{padding:clamp(48px,8vw,110px) 0 clamp(32px,4vw,56px)}
 .case h1{font-size:clamp(60px,15vw,230px);line-height:.85;letter-spacing:-.055em;margin-bottom:26px}
-.case dl{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px;margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
+.case dl{display:grid;grid-template-columns:minmax(0,60em);gap:24px 48px;margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
 .case dt{font-size:14px;color:var(--mute);margin-bottom:4px}
 .case.form{--accent:#C6F04A}.case.noire{--accent:#E0AE5C}.case.nonsense{--accent:#FF4FA3}
 .case .tag{color:var(--accent)}
