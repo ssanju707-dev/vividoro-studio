@@ -1,0 +1,11 @@
+/* homepage look for prices, work and the older case pages (loaded last) */
+:root{--bg:#f5f4f1;--bg2:#eceae5;--panel:#fff;--line:#dcdad4;--text:#141312;--mute:#5d5a54;--a:#141312;--b:#141312;--grad:linear-gradient(#141312,#141312)}
+body{font-family:"Inter Tight",sans-serif;background:var(--bg);color:var(--text)}
+h1,h2,h3{font-family:"Inter Tight",sans-serif!important;font-weight:500!important;letter-spacing:-.03em!important}
+h1{font-weight:400!important;letter-spacing:-.045em!important;line-height:.98!important}
+h2{font-weight:400!important;letter-spacing:-.04em!important}
+nav{background:#f5f4f1!important;border-bottom:1px solid rgba(20,19,18,.14)!important;backdrop-filter:none!important}
+.btn,input,textarea,select{border-radius:2px!important}
+.btn:hover{box-shadow:none!important}
+.full,.scroll{border-radius:4px!important}
+.wa{background:#25D366!important;color:#06210f!important}
