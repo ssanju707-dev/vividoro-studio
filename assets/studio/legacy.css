@@ -13,3 +13,6 @@ nav{background:rgba(14,13,11,.88)!important}
 /* phone header: keep the logo on one line, and drop the text button that squeezes it */
 nav .logo{white-space:nowrap;flex-shrink:0}
 @media(max-width:520px){nav .nr .btn:not(.wa){display:none}}
+
+/* phone: let the long WhatsApp button wrap inside small screens */
+@media(max-width:380px){.cta .btn{max-width:100%;white-space:normal;text-align:center;height:auto}}
