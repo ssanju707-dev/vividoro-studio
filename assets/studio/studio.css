@@ -226,3 +226,6 @@ details p{color:var(--mute);padding:0 0 26px;max-width:40em}
 @media(max-width:1000px){.idxs{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:860px){.row,.row.flip{grid-template-columns:1fr}.row.flip .r-img{order:0}.lead-media{aspect-ratio:4/5}}
 @media(max-width:560px){.idxs{grid-template-columns:1fr 1fr}.idx b{font-size:18px}}
+.cta-note{color:var(--mute);font-size:15px;margin:-24px 0 32px}
+.bundle .amt small{font:500 15px "Instrument Sans",sans-serif;letter-spacing:0;opacity:.7}
+
