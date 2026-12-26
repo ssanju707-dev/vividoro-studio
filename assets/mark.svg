@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C4411B"/><stop offset="1" stop-color="#C4411B"/></linearGradient></defs>
-  <rect width="200" height="200" fill="#F6F1E7"/>
-  <circle cx="100" cy="100" r="46" fill="none" stroke="url(#g)" stroke-width="22"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Vividoro"><rect width="200" height="200" rx="44" fill="#e4472b"/><path fill="#140d0a" fill-rule="evenodd" d="M24 34H176L118 170H82Z M121.5 48a22 22 0 1 0 0 44a22 22 0 1 0 0-44Z"/></svg>

@@ -19,3 +19,6 @@ nav .logo{white-space:nowrap;flex-shrink:0}
 
 /* outline buttons take the text colour on the light page */
 .btn.ghost{color:var(--text)!important;border-color:var(--line)!important}
+
+/* smaller logo on the narrowest phones */
+@media(max-width:380px){.logo svg{height:24px!important}nav .btn{padding:9px 11px!important;font-size:13px!important}}
