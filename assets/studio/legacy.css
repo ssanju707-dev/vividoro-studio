@@ -9,3 +9,7 @@ nav ul.open a{display:block;padding:13px 0;font-size:18px;color:var(--text)}
 }
 @media(max-width:420px){nav .nr .btn.mag{display:none}}
 nav{background:rgba(14,13,11,.88)!important}
+
+/* phone header: keep the logo on one line, and drop the text button that squeezes it */
+nav .logo{white-space:nowrap;flex-shrink:0}
+@media(max-width:520px){nav .nr .btn:not(.wa){display:none}}
