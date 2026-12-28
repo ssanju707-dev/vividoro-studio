@@ -243,15 +243,3 @@ h1,h2,h3{font-weight:500}
 .case .c-hero .kicker,.case .c-hero dt,.case .c-hero .tag{color:inherit}
 .case .c-hero dl,.case .c-hero dd{color:inherit;border-color:color-mix(in srgb,currentColor 30%,transparent)}
 .flow figure,figure{border-radius:4px}
-
-/* about and earlier work */
-.jobs{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
-.jobs li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
-.jobs span{color:var(--mute)}
-.past{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 16px}
-.past img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-bottom:12px}
-.past b{display:block;font-weight:500;font-size:18px;line-height:1.3}
-.past span{color:var(--mute);font-size:14.5px}
-.past-more{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
-@media(max-width:900px){.past{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.past{grid-template-columns:1fr}}
