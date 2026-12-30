@@ -256,3 +256,6 @@ h1,h2,h3{font-weight:500}
 .foot .ind h4{width:100%;color:#f4efe3;margin:0}
 .foot .base{margin-top:40px;padding-top:20px;border-top:1px solid rgba(244,239,227,.14)}
 @media(max-width:820px){.foot .f-top{grid-template-columns:1fr}.foot .f-talk{text-align:left}}
+
+/* demo websites */
+.sites{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 18px;margin-top:28px}.sites a{grid-column:span 2;display:block}.sites a:nth-child(-n+2){grid-column:span 3}.sites img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;transition:transform .5s}.sites a:hover img{transform:translateY(-4px)}.sites b{display:block;margin-top:12px;font-size:19px}.sites span{display:block;font-size:14px;opacity:.65}@media(max-width:760px){.sites{grid-template-columns:1fr}.sites a,.sites a:nth-child(-n+2){grid-column:auto}}
