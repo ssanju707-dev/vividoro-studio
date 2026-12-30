@@ -261,3 +261,4 @@ h1,h2,h3{font-weight:500}
 .sites{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 18px;margin-top:28px}.sites a{grid-column:span 2;display:block}.sites a:nth-child(-n+2){grid-column:span 3}.sites img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;transition:transform .5s}.sites a:hover img{transform:translateY(-4px)}.sites b{display:block;margin-top:12px;font-size:19px}.sites span{display:block;font-size:14px;opacity:.65}@media(max-width:760px){.sites{grid-template-columns:1fr}.sites a,.sites a:nth-child(-n+2){grid-column:auto}}
 /* case pages: every single image fits on screen, under the header */
 .case:not(.signal):not(.elsewhere) .flow>figure img,.case:not(.signal):not(.elsewhere) .flow>figure video{width:auto;max-width:100%;max-height:calc(100vh - 120px);margin-inline:auto;border-radius:6px}
+.g-fit{grid-template-columns:var(--cols)}@media(max-width:760px){.g-fit{grid-template-columns:1fr}}
