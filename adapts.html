@@ -100,7 +100,70 @@ label{display:grid;gap:6px;font-size:14px;color:#5d5a54}
 <img src="assets/adapts/hero.webp" width="1082" height="1035" alt="One sunglasses campaign, SOLA Chase the Sun, shown as a master poster and adapted to story, post, banner and listing sizes">
 </div>
 <div class="w">
-<!--sets--><section id="adapts" class="sets"><h2>One master in. Every size out.</h2><h3>AUREL · headphone launch</h3><div class="set"><figure class=m style="--r:1"><img src="assets/adapts/aurel.webp" alt="Master · 1:1" style="aspect-ratio:1"><figcaption>Master · 1:1</figcaption></figure><figure style="--r:0.5625"><img src="assets/adapts/aurel-story.webp" alt="Story · 9:16" style="aspect-ratio:0.5625"><figcaption>Story · 9:16</figcaption></figure><figure style="--r:1.7778"><img src="assets/adapts/aurel-wide.webp" alt="Banner · 16:9" style="aspect-ratio:1.7778"><figcaption>Banner · 16:9</figcaption></figure></div><h3>KOVA · festive sale</h3><div class="set"><figure class=m style="--r:1.7778"><img src="assets/adapts/kova.webp" alt="Master · 16:9" style="aspect-ratio:1.7778"><figcaption>Master · 16:9</figcaption></figure><figure style="--r:0.5625"><img src="assets/adapts/kova-story.webp" alt="Story · 9:16" style="aspect-ratio:0.5625"><figcaption>Story · 9:16</figcaption></figure><figure style="--r:1"><img src="assets/adapts/kova-square.webp" alt="Feed · 1:1" style="aspect-ratio:1"><figcaption>Feed · 1:1</figcaption></figure></div><p class="note">Studio concept campaigns, with AI-assisted imagery.</p></section><!--/sets-->
+<!--sets--><!--pg--><section id="play"><p class="eyebrow">Try it</p><h2>Drag the frame.</h2>
+<p class="lede">Pull the corner or pick a size. The headline, photo and button move to fit, the way our designers recompose your master.</p>
+<div class="pg-sizes" role="group" aria-label="Preset sizes"><button type="button" data-r="0.5625">Story 9:16</button><button type="button" data-r="0.8">Feed 4:5</button><button type="button" data-r="1">Square 1:1</button><button type="button" data-r="1.778">Landscape 16:9</button><button type="button" data-r="4">Banner 4:1</button><button type="button" data-r="8">Leaderboard 8:1</button></div>
+<div class="pg-stage"><div class="pg-box">
+<div class="pg-f"><img src="assets/adapts/sola-clean.webp" alt="SOLA sunglasses campaign that rearranges as the frame changes shape" draggable="false"><div class="pg-fc"><span>SOLA</span><strong>CHASE <br>THE SUN</strong><em>SHOP NOW</em></div></div>
+<button type="button" class="pg-grip" aria-label="Resize the frame. Drag, or use the arrow keys."></button></div></div>
+<p class="pg-read" aria-live="polite"></p>
+<p class="note">SOLA is a made-up brand. This is a live demo; client adapts are composed by a designer, size by size.</p></section>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&display=swap">
+<style>
+.pg-sizes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.pg-sizes button{font:500 14px "Inter Tight",sans-serif;padding:9px 16px;border-radius:99px;border:1px solid #c9c6bf;background:none;color:#141312;cursor:pointer}
+.pg-sizes button[aria-pressed=true]{background:#141312;color:#f5f4f1;border-color:#141312}
+.pg-stage{display:flex;justify-content:center;align-items:center;height:600px;border:1px dashed #c9c6bf;border-radius:8px;overflow:hidden}
+.pg-box{position:relative;width:360px;height:520px;flex:none}
+.pg-box.ease{transition:width .55s cubic-bezier(.4,0,.2,1),height .55s cubic-bezier(.4,0,.2,1)}
+.pg-f{position:absolute;inset:0;overflow:hidden;border-radius:6px;background:#1765b9;user-select:none;-webkit-user-select:none}
+.pg-f img{position:absolute;max-width:none;-webkit-mask-image:linear-gradient(90deg,#0000,#000 22%),linear-gradient(#0000,#000 18%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#0000,#000 22%),linear-gradient(#0000,#000 18%);mask-composite:intersect}
+.pg-fc{position:absolute;display:flex;flex-direction:column;align-items:flex-start;color:#fff;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-style:italic;font-weight:800;line-height:.9;white-space:nowrap}
+.pg-fc span{font-family:"Inter Tight",sans-serif;font-style:normal;font-weight:600;letter-spacing:.14em}
+.pg-fc em{background:#faf6ec;color:#104baa;border-radius:.28em;line-height:1;padding:.45em .9em}
+.pg-grip{position:absolute;right:-14px;bottom:-14px;width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:#141312 linear-gradient(135deg,#0000 42%,#fff 42% 48%,#0000 48% 58%,#fff 58% 64%,#0000 64%);cursor:nwse-resize;touch-action:none;box-shadow:0 2px 10px #0005}
+.pg-read{margin-top:14px;font-size:14px;color:#5d5a54;text-align:center}
+@media(max-width:700px){.pg-stage{height:480px}}
+</style>
+<script>
+(function(){
+var sec=document.getElementById('play'),stage=sec.querySelector('.pg-stage'),box=sec.querySelector('.pg-box'),f=sec.querySelector('.pg-f'),img=f.querySelector('img'),c=f.querySelector('.pg-fc'),brand=c.children[0],head=c.children[1],cta=c.children[2],grip=sec.querySelector('.pg-grip'),read=sec.querySelector('.pg-read'),btns=sec.querySelectorAll('.pg-sizes button');
+var sky=['#0955aa 0','#1765b9 25%','#2f79c6 50%','#488ac7 75%','#6598c6 100%'];
+function max(){return {w:stage.clientWidth-40,h:stage.clientHeight-40}}
+function layout(){
+  var W=box.offsetWidth,H=box.offsetHeight,r=W/H,p=Math.max(8,Math.min(W,H)*.07),fs,s,x,y,name,line=r>=2.8;
+  head.querySelector('br').style.display=line?'none':'';
+  cta.style.display=line||H<190?'none':'';
+  if(line){name=r>=6?'Leaderboard':'Banner';fs=Math.min(H*.42,W*.075)}
+  else if(r>=1.25){name='Landscape';fs=Math.min(W*.095,H*.2)}
+  else if(r>=.9){name='Square';fs=Math.min(W*.14,H*.14)}
+  else{name=r<.65?'Story':'Feed';fs=Math.min(W*.19,H*.12)}
+  head.style.fontSize=fs+'px';brand.style.fontSize=Math.max(8,fs*.27)+'px';brand.style.marginBottom=fs*.2+'px';
+  cta.style.fontSize=Math.max(9,fs*.3)+'px';cta.style.marginTop=fs*.3+'px';
+  c.style.left=p+'px';c.style.top=(r>=1.25?Math.max(2,(H-c.offsetHeight)/2):p)+'px';
+  if(line){s=Math.max(H*2,W*.34);x=W-s;y=H*.5-s*.45}
+  else if(r>=1.25){s=Math.max(H*1.04,W*.6);x=W-s;y=H-s;if(y<-s*.18)y=-s*.18}
+  else{var free=H-(c.offsetTop+c.offsetHeight);s=Math.max(Math.min(free/.74,W*1.5),H*.55,W*.82);x=Math.max(W-s,Math.min(0,W/2-s*.68));if(s<W)x=W-s;y=H-s}
+  img.style.width=img.style.height=s+'px';img.style.left=x+'px';img.style.top=y+'px';
+  f.style.background='linear-gradient(180deg,'+sky.map(function(t){var a=t.split(' ');return a[0]+' '+(y+s*parseFloat(a[1])/100)+'px'}).join(',')+')';
+  read.textContent=name+' · '+Math.round(W)+' × '+Math.round(H);
+}
+function size(w,h){var m=max();box.style.width=Math.round(Math.max(120,Math.min(m.w,w)))+'px';box.style.height=Math.round(Math.max(60,Math.min(m.h,h)))+'px';layout()}
+function press(b){btns.forEach(function(o){o.setAttribute('aria-pressed',o===b)})}
+function preset(b){var m=max(),r=+b.dataset.r,w=m.w,h=w/r;if(h>m.h){h=m.h;w=h*r}press(b);box.classList.add('ease');box.style.width=Math.round(w)+'px';box.style.height=Math.round(h)+'px'}
+btns.forEach(function(b){b.addEventListener('click',function(){preset(b)})});
+new ResizeObserver(layout).observe(box);
+var start;
+grip.addEventListener('pointerdown',function(e){e.preventDefault();grip.setPointerCapture(e.pointerId);box.classList.remove('ease');press(null);start={x:e.clientX,y:e.clientY,w:box.offsetWidth,h:box.offsetHeight}});
+grip.addEventListener('pointermove',function(e){if(start)size(start.w+(e.clientX-start.x)*2,start.h+(e.clientY-start.y)*2)});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(n){grip.addEventListener(n,function(){start=null})});
+grip.addEventListener('keydown',function(e){var d={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}[e.key];if(!d)return;e.preventDefault();box.classList.remove('ease');press(null);size(box.offsetWidth+d[0],box.offsetHeight+d[1])});
+var width=stage.clientWidth;addEventListener('resize',function(){if(stage.clientWidth!==width){width=stage.clientWidth;size(box.offsetWidth,box.offsetHeight)}});
+preset(btns[1]);
+if(document.fonts)document.fonts.load('italic 800 40px "Barlow Condensed"').then(layout);
+})();
+</script><!--/pg-->
+<section id="adapts" class="sets"><h2>One master in. Every size out.</h2><h3>AUREL · headphone launch</h3><div class="set"><figure class=m style="--r:1"><img src="assets/adapts/aurel.webp" alt="Master · 1:1" style="aspect-ratio:1"><figcaption>Master · 1:1</figcaption></figure><figure style="--r:0.5625"><img src="assets/adapts/aurel-story.webp" alt="Story · 9:16" style="aspect-ratio:0.5625"><figcaption>Story · 9:16</figcaption></figure><figure style="--r:1.7778"><img src="assets/adapts/aurel-wide.webp" alt="Banner · 16:9" style="aspect-ratio:1.7778"><figcaption>Banner · 16:9</figcaption></figure></div><h3>KOVA · festive sale</h3><div class="set"><figure class=m style="--r:1.7778"><img src="assets/adapts/kova.webp" alt="Master · 16:9" style="aspect-ratio:1.7778"><figcaption>Master · 16:9</figcaption></figure><figure style="--r:0.5625"><img src="assets/adapts/kova-story.webp" alt="Story · 9:16" style="aspect-ratio:0.5625"><figcaption>Story · 9:16</figcaption></figure><figure style="--r:1"><img src="assets/adapts/kova-square.webp" alt="Feed · 1:1" style="aspect-ratio:1"><figcaption>Feed · 1:1</figcaption></figure></div><p class="note">Studio concept campaigns, with AI-assisted imagery.</p></section><!--/sets-->
 
 <!--gal--><section id="work"><h2>Every kind of creative.</h2><div class="gal">
 <figure class="c s4"><div class="a gem "><img class="bg" src="assets/adapts/stride.webp" alt="Launch creative · footwear" loading="lazy"></div><figcaption>Launch creative · footwear</figcaption></figure>

@@ -1,7 +1,7 @@
 /* Dark theme: flips the neutral colours in the page's own CSS. Artwork and brand colours are left alone. */
 (function () {
   var KEY = 'vivTheme', root = document.documentElement, sheet, button;
-  var SKIP = /\.world|\.panel|\.lead-media|\.art\b|\.phone|\.fab|\.wa\b|\.c-hero|\.cur|\.ba\b|\.stack|\.a\b|\.a\.|\.gem|\.sale|\.list|\.info|\.offer(?!\w)|\.qc|\.story|\.fest|\.aplus|\.cat|\.push|\.kit|\.mail|\.ind|\.ichip|\.theme-btn|::?selection|\.contact|\.foot/;
+  var SKIP = /\.world|\.panel|\.lead-media|\.art\b|\.phone|\.fab|\.wa\b|\.c-hero|\.cur|\.ba\b|\.stack|\.a\b|\.a\.|\.gem|\.sale|\.list|\.info|\.offer(?!\w)|\.qc|\.story|\.fest|\.aplus|\.cat|\.push|\.kit|\.mail|\.ind|\.ichip|\.theme-btn|::?selection|\.contact|\.foot|\.pg-f|\.pg-grip/;
   var COLOR = /#[0-9a-f]{3,8}\b|rgba?\([^)]*\)|\bwhite\b/gi;
 
   function flip(c) {
@@ -31,7 +31,7 @@
   function walk(rules) {
     var out = '';
     Array.prototype.forEach.call(rules, function (rule) {
-      if (rule.media) {
+      if (rule.media && rule.cssRules) {
         var inner = walk(rule.cssRules);
         if (inner) out += '@media ' + rule.media.mediaText + '{' + inner + '}';
         return;
