@@ -77,41 +77,6 @@ h1,h2,h3{font-weight:500}
 
 <section class="sec line" id="websites"><div class="wrap"><div class="s-head rv"><h2>Websites</h2><p>Open one and try it.</p></div><div class="sites"><a href="salon/"><img loading="lazy" src="salon/social/web/site-desktop.jpg" alt="Thread &amp; Ivory website"><b>Thread &amp; Ivory</b><span>Salon &middot; website</span></a><a href="barbershop/"><img loading="lazy" src="barbershop/social/web/site-desktop.jpg" alt="Ironwood Barber Co. website"><b>Ironwood Barber Co.</b><span>Barbershop &middot; website</span></a><a href="fitness/"><img loading="lazy" src="fitness/social/web/site-desktop.jpg" alt="Rally website"><b>Rally</b><span>Fitness studio &middot; website</span></a><a href="realty/"><img loading="lazy" src="realty/social/web/site-desktop.jpg" alt="Hearth &amp; Key website"><b>Hearth &amp; Key</b><span>Property agency &middot; website</span></a><a href="clinic/"><img loading="lazy" src="clinic/social/web/site-desktop.jpg" alt="Lumen Dental website"><b>Lumen</b><span>Dental clinic &middot; website</span></a></div></div></section>
 
-<section class="sec line" id="shelf"><div class="wrap">
-<div class="s-head"><h2>Would you pick it up?</h2><p>Same jar, same pickle. Only the label changes. Squint and see which one you still notice.</p></div>
-<div class="sh-bar"><button type="button" data-a="squint" aria-pressed="false">Squint</button><button type="button" data-a="shuffle">Shuffle the shelf</button><button type="button" data-a="plain" aria-pressed="false">Take our design off</button></div>
-<ul class="sh-row"><li><img src="assets/shelf/plain1.webp" alt="A mango pickle jar with a plain white label" width="420" height="694" loading="lazy"></li><li><img src="assets/shelf/plain3.webp" alt="A mango pickle jar with a red and white label" width="420" height="694" loading="lazy"></li><li><img src="assets/shelf/plain4.webp" alt="A mango pickle jar with a kraft paper label" width="420" height="694" loading="lazy"></li><li class="sh-ours"><img src="assets/shelf/khara.webp" alt="A mango pickle jar with the KHARA label designed by Vividoro" width="420" height="694" loading="lazy"></li><li><img src="assets/shelf/plain5.webp" alt="A mango pickle jar with a pale yellow label" width="420" height="694" loading="lazy"></li><li><img src="assets/shelf/plain2.webp" alt="A mango pickle jar with a plain yellow label" width="420" height="694" loading="lazy"></li></ul>
-<p class="sh-say" aria-live="polite">The KHARA label is our design.</p>
-<div class="sh-end"><a class="btn" href="https://wa.me/918123523989?text=Hi%20Vividoro%2C%20I%27d%20like%20to%20see%20how%20my%20pack%20does%20on%20a%20shelf.%0ABrand%3A%0AProduct%3A%0A" target="_blank" rel="noopener">Put your pack to the test</a><p class="note">KHARA is a Vividoro studio project. The plain labels are made up for comparison.</p></div>
-</div></section>
-<style>/*shelf*/
-.sh-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.sh-bar button{font:600 14px "Inter Tight",sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--paper);cursor:pointer}
-.sh-bar button[aria-pressed=true]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.sh-row{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);row-gap:18px;padding:0}
-.sh-row li{padding:0 6px;border-bottom:12px solid #b98f62;box-shadow:0 12px 14px -10px #0006}
-.sh-row img{display:block;width:100%;height:auto;transition:filter .5s}
-.sh-row.squint img{filter:blur(7px)}
-.sh-say{margin-top:20px;color:var(--mute);text-align:center}
-.sh-end{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:center;margin-top:22px}.sh-end .note{margin:0}
-@media(max-width:700px){.sh-row{grid-template-columns:repeat(3,1fr)}.sh-row li{padding:0 3px}.sh-row.squint img{filter:blur(4px)}}
-</style>
-<script>
-(function(){
-var s=document.getElementById('shelf'),row=s.querySelector('.sh-row'),say=s.querySelector('.sh-say'),ours=row.querySelector('.sh-ours img'),alt=ours.alt;
-s.querySelector('.sh-bar').addEventListener('click',function(e){
-  var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
-  if(a==='shuffle'){var li=[].slice.call(row.children),was=li.indexOf(row.querySelector('.sh-ours'));
-    do{for(var i=li.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=li[i];li[i]=li[j];li[j]=t}}while(li.indexOf(row.querySelector('.sh-ours'))===was);
-    li.forEach(function(x){row.appendChild(x)});return}
-  var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
-  if(a==='squint'){row.classList.toggle('squint',on);return}
-  ours.src='assets/shelf/'+(on?'plain2':'khara')+'.webp';ours.alt=on?'A mango pickle jar with a plain yellow label':alt;
-  b.textContent=on?'Put our design back':'Take our design off';
-  say.textContent=on?'Now which one is yours?':'The KHARA label is our design.';
-});
-})();
-</script>
 <section class="sec line" id="services"><div class="wrap">
 <div class="s-head rv"><h2>What we make</h2><p>One studio, one visual language, from the logo to the launch film.</p></div>
 <a class="svc rv" href="prices.html#brand"><h3>Brand identity</h3><p>Logo, colour, type, packaging and the rules that keep them consistent.</p><span class="from">Logo design from <span data-usd="$449" data-inr="₹14,999">$449</span></span><span class="go" aria-hidden="true">&rarr;</span></a><a class="svc rv" href="prices.html#social"><h3>Campaigns and social</h3><p>One idea carried across posters, outdoor, feed, stories and ads, resized for every placement.</p><span class="from">Post sets from <span data-usd="$149" data-inr="₹5,999">$149</span></span><span class="go" aria-hidden="true">&rarr;</span></a><a class="svc rv" href="prices.html#motion"><h3>Motion and film</h3><p>Reels, logo animation, product teasers and invitation videos.</p><span class="from">Logo animation from <span data-usd="$199" data-inr="₹6,999">$199</span></span><span class="go" aria-hidden="true">&rarr;</span></a><a class="svc rv" href="prices.html#web"><h3>Web and digital</h3><p>Landing pages, business websites and app screens that load fast and read well on a phone.</p><span class="from">Landing pages from <span data-usd="$650" data-inr="₹19,999">$650</span></span><span class="go" aria-hidden="true">&rarr;</span></a><a class="svc rv" href="adapts.html"><h3>Resizing and adapts</h3><p>One master creative, recomposed for every size you need, for teams that post daily.</p><span class="from">Free sample, no commitment</span><span class="go" aria-hidden="true">&rarr;</span></a>
